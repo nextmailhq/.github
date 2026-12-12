@@ -1,0 +1,33 @@
+name: Bug report
+description: Something does not work the way the docs or the README say.
+labels:
+  - bug
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      description: The smallest example that shows it, with the commands in order.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version of the package, and of Bun or Node.js.
+      placeholder: '@nextmail/engine 0.1.0, Bun 1.3.14'
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Lines from the log or the terminal, with keys and addresses removed.
+      render: text

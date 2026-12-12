@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://nextmail.sh/security
+    about: Report it privately, never in an issue.
+  - name: Questions and help
+    url: https://nextmail.sh/docs
+    about: The docs, and how to reach support.
