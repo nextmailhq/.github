@@ -22,7 +22,7 @@ body:
     attributes:
       label: Version
       description: The version of the package, and of Bun or Node.js.
-      placeholder: '@nextmail/engine 0.1.0, Bun 1.3.14'
+      placeholder: '@nextmail/engine 0.1.0, Bun 1.4.5'
     validations:
       required: true
   - type: textarea
